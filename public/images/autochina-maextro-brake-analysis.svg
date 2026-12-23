@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title description">
+  <title id="title">Maextro V800 brake pedal failure analysis</title>
+  <desc id="description">Original editorial illustration of a brake pedal assembly with a highlighted fracture point, alongside the headline Brake pedal failure.</desc>
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#c9c4ba" stroke-width="1" opacity=".42"/>
+    </pattern>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f0e7"/>
+      <stop offset="1" stop-color="#e5dfd2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="#f4f0e7"/>
+  <rect x="0" y="0" width="575" height="675" fill="url(#panel)"/>
+  <rect x="0" y="0" width="575" height="675" fill="url(#grid)"/>
+  <path d="M575 0h625v675H575z" fill="#202423"/>
+  <path d="M575 0h10v675h-10z" fill="#e2543d"/>
+  <g fill="none" stroke="#292e2c" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M161 137h259" stroke-width="13"/>
+    <path d="M199 137v126c0 25 20 45 45 45h85" stroke-width="25"/>
+    <path d="M329 308l82 134" stroke-width="24"/>
+    <path d="M364 422l103-62" stroke-width="24"/>
+    <path d="M335 324l-38 23" stroke-width="9"/>
+    <path d="M409 443l-19 12" stroke-width="9"/>
+    <path d="M143 137v-31m280 31v-31" stroke-width="7"/>
+    <path d="M151 508h290" stroke-width="3" stroke-dasharray="8 10" opacity=".55"/>
+  </g>
+  <g fill="#292e2c">
+    <circle cx="199" cy="137" r="20"/>
+    <circle cx="329" cy="308" r="17"/>
+    <circle cx="407" cy="438" r="16"/>
+  </g>
+  <path d="M317 316l19 21-20 11 11 18-25-9 6-17-12-12z" fill="#e2543d" stroke="#f4f0e7" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M337 333l82-63" fill="none" stroke="#e2543d" stroke-width="3" stroke-dasharray="7 7"/>
+  <circle cx="426" cy="265" r="7" fill="#e2543d"/>
+  <text x="647" y="76" fill="#a9b0a9" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="3">AUTOCHINA RESEARCH</text>
+  <path d="M647 101h443" stroke="#69706c" stroke-width="1"/>
+  <text x="647" y="186" fill="#f4f0e7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="3">MAEXTRO V800</text>
+  <text x="642" y="284" fill="#f4f0e7" font-family="Arial, Helvetica, sans-serif" font-size="67" font-weight="800">BRAKE PEDAL</text>
+  <text x="642" y="363" fill="#f4f0e7" font-family="Arial, Helvetica, sans-serif" font-size="67" font-weight="800">FAILURE</text>
+  <path d="M647 398h443" stroke="#e2543d" stroke-width="5"/>
+  <text x="647" y="444" fill="#c8cec7" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400">Three cars. Three broken brackets.</text>
+  <text x="647" y="478" fill="#c8cec7" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400">What the test and response reveal.</text>
+</svg>
