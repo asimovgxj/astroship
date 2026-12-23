@@ -12,7 +12,7 @@ AutoChina is a content site focused on China's electric vehicle industry, strate
 
 ## Deployment
 
-The active production deployment is on Cloudflare Pages and is connected to the GitHub repository. The canonical site is configured in [astro.config.mjs](astro.config.mjs), and the Node engine is pinned to 22.19.0 in [package.json](package.json).
+The active production deployment is on Cloudflare Pages and is connected to the GitHub repository. The canonical site is configured in [astro.config.mjs](astro.config.mjs). The Node runtime is pinned to 22.22.2 in [.nvmrc](.nvmrc), while [package.json](package.json) declares Node 22.19.0 as its minimum.
 
 ## Local development
 
