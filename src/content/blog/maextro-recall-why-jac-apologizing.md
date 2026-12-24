@@ -60,7 +60,7 @@ Haima comes up in any discussion of contract manufacturing. After XPeng left, Ha
 
 In recent years, nearly every EV startup has tried to move away from contract manufacturing and keep the license and the factory in its own hands. Huawei has gone the other way: it refuses to build cars and leaves manufacturing to its partners. Neither model is right or wrong in itself. But the Maextro case makes one thing clear. Buyers order the car because of the Huawei brand, but when something goes wrong, JAC is the one that signs off and takes responsibility.
 
-Next time you go car shopping, take a look at the "Manufacturer" field on the certificate of conformity.
+As more Chinese EV brands head overseas, industry professionals and consumers around the world should know: who actually builds the car, and who's on the hook when something goes wrong?
 
 ***
 
